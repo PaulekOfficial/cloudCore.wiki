@@ -4,7 +4,7 @@ CloudCore is a plugin for the popular multiplayer engine: spigot for minecraft. 
 The basic functions of the plugin are:
 * Game mode manipulation - `/gm`, `/gamemode`
 * Teleportation to any location - `/tp`, `/tphere`, `/tpall`, `/tpa`, `tpahere`, `/tppos`
-* Homes and warps - `/home`, '/warp'
+* Homes and warps - `/home`, `/warp`
 * Private messaging - `/msg`, `/r`
 
 The plugin also has an easy-to-use configuration, a fragment of it can be found below:
